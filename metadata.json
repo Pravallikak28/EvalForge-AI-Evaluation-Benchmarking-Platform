@@ -1,0 +1,6 @@
+{
+  "name": "EvalForge",
+  "description": "Enterprise AI Evaluation & Benchmarking Workspace for prompt engineering, latency analytics, and automated model assessments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
